@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sandbox Battle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Sandbox Battle Game</h1>
+
+<div id="battle">
+    <div class="unit" id="player">
+        <h2>Player</h2>
+        <p id="playerHP"></p>
+        <p id="playerShield"></p>
+    </div>
+
+    <div class="unit" id="enemy">
+        <h2>Enemy</h2>
+        <p id="enemyHP"></p>
+        <p id="enemyShield"></p>
+    </div>
+</div>
+
+<button onclick="startBattle()">Start Battle</button>
+
+<pre id="log"></pre>
+
+<script src="game.js"></script>
+</body>
+</html>
